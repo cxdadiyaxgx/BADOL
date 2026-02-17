@@ -1,11 +1,11 @@
 Module.exports = {
-  BOT_TOKEN: "YOUR-BOT-TOKEN-HERE",
+  BOT_TOKEN: "8345906422:AAEZBBcO7vtO6ZPhiJoWCFKN3kAEfITOjsY",
 
   BOT_SETTINGS: {
     NAME: "𝄞⋆⃝🧚‍𝐌𝐂𝐒-𝐁𝐎𝐓🧚‍⋆⃝𝄞",
     VERSION: "2.5.0-VIP",
     PREFIX: "/",
-    ADMINS: ["6954597258"],
+    ADMINS: ["8287206585"],
     CREDIT: "MOHAMMAD BADOL",
     FOOTER: "© 𝟐𝟎𝟐𝟔 𝐌𝐂𝐒 𝐁𝐎𝐓 𝐏𝐑𝐎𝐉𝐄𝐂𝐓"
   },
